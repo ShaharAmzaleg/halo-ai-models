@@ -8,11 +8,11 @@
         "en"
       ],
       "modelType": "bert",
-      "modelVersion": 14,
-      "url": "https://github.com/ShaharAmzaleg/halo-ai-models/releases/download/models-he-v14/model_int8.onnx",
-      "tokenizerUrl": "https://github.com/ShaharAmzaleg/halo-ai-models/releases/download/models-he-v14/tokenizer.json",
+      "modelVersion": 15,
+      "url": "https://github.com/ShaharAmzaleg/halo-ai-models/releases/download/models-he-v15/model_int8.onnx",
+      "tokenizerUrl": "https://github.com/ShaharAmzaleg/halo-ai-models/releases/download/models-he-v15/tokenizer.json",
       "sizeBytes": 185243240,
-      "sha256": "eaa7911d273c176dcaf1abca90c48b1c5051892fdbff2dda595607ea7fe3b48a",
+      "sha256": "8b5027d1dc6e979fd3304670b55950d76b3428bcd893ee533ee1726376741365",
       "toxicIndex": 1
     },
     {
